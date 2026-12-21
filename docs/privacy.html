@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — rclone-pool</title>
+<meta name="description" content="Privacy policy for rclone-pool, a personal OAuth client used with rclone to access the owner's own Google Drive files.">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: #1f2430;
+    background: #f7f8fa;
+  }
+  header {
+    background: #ffffff;
+    border-bottom: 1px solid #e3e6ec;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 16px 0; gap: 16px; flex-wrap: wrap;
+  }
+  nav .brand { font-weight: 700; font-size: 1.05rem; letter-spacing: .2px; }
+  nav a { color: #1a56db; text-decoration: none; font-weight: 600; }
+  nav a:hover { text-decoration: underline; }
+  main { padding: 44px 0 8px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 10px; }
+  h2 { font-size: 1.22rem; margin: 32px 0 8px; }
+  .updated { color: #667085; margin-top: 0; }
+  p, li { font-size: 1rem; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #1a56db; }
+  footer {
+    margin-top: 48px; padding: 22px 0 34px; border-top: 1px solid #e3e6ec;
+    color: #667085; font-size: .92rem;
+  }
+  footer p { margin: 6px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <span class="brand">rclone-pool</span>
+      <span>
+        <a href="index.html">Home</a> &nbsp;·&nbsp;
+        <a href="https://github.com/zeyniyoimiya-art/rcloner">GitHub repository</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Privacy Policy for rclone-pool</h1>
+  <p class="updated">Effective date: December 21, 2026 &nbsp;·&nbsp; Last updated: December 21, 2026</p>
+
+  <p>
+    This Privacy Policy explains how the personal application <strong>rclone-pool</strong>
+    ("the app") accesses, uses, stores, and shares Google user data. The app is a
+    private, personal-use OAuth 2.0 client configuration used together with the
+    open-source tool <a href="https://rclone.org/">rclone</a> to access Google Drive
+    accounts owned by the same person who operates the app, from that person's own
+    computer. This page itself is a static website and collects no data from its visitors.
+  </p>
+
+  <h2>1. Google user data the app accesses</h2>
+  <p>When the owner signs in with Google and operates rclone, the app may access:</p>
+  <ul>
+    <li>Basic account identification information shown during sign-in (such as the account email address), used to know which of the owner's accounts is connected.</li>
+    <li>Google Drive file metadata and file content for the files the owner chooses to list, read, upload, download, or synchronize with rclone.</li>
+    <li>OAuth credentials issued by Google (access and refresh tokens) resulting from the owner's consent, used only to authenticate API requests on the owner's computer.</li>
+  </ul>
+  <p>
+    The app requests Google Drive API access (including file read/write and metadata
+    scopes) because rclone needs that access to perform the file operations described above.
+  </p>
+
+  <h2>2. How Google user data is used</h2>
+  <p>Google user data is used only to provide the functionality described on the <a href="index.html">home page</a>:</p>
+  <ul>
+    <li>To authenticate to Google Drive on behalf of the account owner.</li>
+    <li>To mount, list, read, write, and synchronize the owner's own files between the owner's computer and the owner's Google Drive accounts, as directed by the owner.</li>
+    <li>To maintain those transfers and connections while rclone is running.</li>
+  </ul>
+
+  <h2>3. Limited Use commitment</h2>
+  <p>
+    The app's access to, use of, retention of, and sharing of Google user data is limited
+    to the purposes described in this policy. In particular, the app does not sell Google
+    user data, does not use it for serving advertising, and does not share it with data
+    brokers or other third parties for those purposes. No Google user data is read by
+    humans, except where necessary to operate the app securely, to comply with applicable
+    law, or with the account owner's consent.
+  </p>
+
+  <h2>4. Sharing</h2>
+  <p>
+    Google user data is not shared with third parties, except:
+  </p>
+  <ul>
+    <li>with Google, when the app calls Google APIs as needed to provide the functionality above; and</li>
+    <li>when disclosure is required by applicable law.</li>
+  </ul>
+  <p>
+    There is no server operated by this project that receives the owner's files or tokens.
+    This website is served as static pages and includes no analytics or advertising trackers.
+  </p>
+
+  <h2>5. Storage, security, and retention</h2>
+  <ul>
+    <li>OAuth tokens are stored only in the local rclone configuration file on the owner's own computer, and are transmitted only to Google over encrypted connections (HTTPS).</li>
+    <li>The owner is responsible for keeping their computer and that configuration file secure.</li>
+    <li>Tokens remain valid until they expire or are revoked (see Section 6). Deleting the local rclone configuration removes the stored tokens from the computer.</li>
+  </ul>
+
+  <h2>6. Your choices and control</h2>
+  <ul>
+    <li>You can revoke the app's access at any time from your Google Account's security settings for third-party access/connections.</li>
+    <li>You can disconnect any account or delete stored tokens by removing or editing the local rclone configuration.</li>
+    <li>Because this is a personal tool operated by its owner on their own devices, there is no separate project account to delete.</li>
+  </ul>
+
+  <h2>7. Changes to this policy</h2>
+  <p>
+    If this policy changes, the updated version will be published on this page with a new
+    "Last updated" date, before the changes take effect.
+  </p>
+
+  <h2>8. Contact</h2>
+  <p>
+    Questions about this policy or the app can be sent through the
+    <a href="https://github.com/zeyniyoimiya-art/rcloner/issues">GitHub issues page for this repository</a>
+    or via the owner's <a href="https://github.com/zeyniyoimiya-art">GitHub profile</a>.
+  </p>
+
+  <p>
+    This is a personal, non-commercial project and is not affiliated with or endorsed by
+    Google LLC or the rclone project.
+  </p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>rclone-pool — personal use only.</p>
+    <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+</body>
+</html>
